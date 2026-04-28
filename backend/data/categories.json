@@ -1,0 +1,57 @@
+{
+    "High Lift (STOL)": {
+        "cl": 1.2,
+        "re": 500000.0,
+        "priority": "L/D"
+    },
+    "High Efficiency": {
+        "cl": 0.45,
+        "re": 1200000.0,
+        "priority": "L/D"
+    },
+    "Endurance (UAV)": {
+        "cl": 0.85,
+        "re": 400000.0,
+        "priority": "L/D"
+    },
+    "Low Cruise Speed": {
+        "cl": 0.7,
+        "re": 300000.0,
+        "priority": "L/D"
+    },
+    "High Cruise Speed": {
+        "cl": 0.25,
+        "re": 2000000.0,
+        "priority": "L/D"
+    },
+    "Low Drag": {
+        "cl": 0.1,
+        "re": 1800000.0,
+        "priority": "CD"
+    },
+    "Low Turbulence": {
+        "cl": 0.35,
+        "re": 1000000.0,
+        "priority": "L/D"
+    },
+    "Maneuverability": {
+        "cl": 0.9,
+        "re": 700000.0,
+        "priority": "L/D"
+    },
+    "Stability": {
+        "cl": 0.4,
+        "re": 1100000.0,
+        "priority": "L/D"
+    },
+    "Smooth Stall": {
+        "cl": 1.15,
+        "re": 400000.0,
+        "priority": "L/D"
+    },
+    "Custom Parameters": {
+        "cl": 0.5,
+        "re": 1000000.0,
+        "priority": "L/D"
+    }
+}

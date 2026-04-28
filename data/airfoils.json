@@ -1,0 +1,134 @@
+[
+    {
+        "Airfoil":"AG35",
+        "Camber":0,
+        "Thickness":0,
+        "Category":"UAV"
+    },
+    {
+        "Airfoil":"E205  (10.48%)",
+        "Camber":0,
+        "Thickness":0,
+        "Category":"STOL"
+    },
+    {
+        "Airfoil":"E387",
+        "Camber":0,
+        "Thickness":0,
+        "Category":"UAV"
+    },
+    {
+        "Airfoil":"E423",
+        "Camber":0,
+        "Thickness":0,
+        "Category":"UAV"
+    },
+    {
+        "Airfoil":"MH 32  8.7%",
+        "Camber":0,
+        "Thickness":0,
+        "Category":"UAV"
+    },
+    {
+        "Airfoil":"NACA 0010",
+        "Camber":0,
+        "Thickness":10,
+        "Category":"Trainer"
+    },
+    {
+        "Airfoil":"NACA 0015",
+        "Camber":0,
+        "Thickness":15,
+        "Category":"Trainer"
+    },
+    {
+        "Airfoil":"NACA 22112",
+        "Camber":0,
+        "Thickness":0,
+        "Category":"Transport"
+    },
+    {
+        "Airfoil":"NACA 23012  12%",
+        "Camber":0,
+        "Thickness":0,
+        "Category":"Trainer"
+    },
+    {
+        "Airfoil":"NACA 23112",
+        "Camber":0,
+        "Thickness":0,
+        "Category":"Transport"
+    },
+    {
+        "Airfoil":"NACA23115",
+        "Camber":0,
+        "Thickness":0,
+        "Category":"Transport"
+    },
+    {
+        "Airfoil":"NACA 2412",
+        "Camber":2,
+        "Thickness":12,
+        "Category":"Trainer"
+    },
+    {
+        "Airfoil":"NACA 4415",
+        "Camber":4,
+        "Thickness":15,
+        "Category":"STOL"
+    },
+    {
+        "Airfoil":"NACA 4415",
+        "Camber":4,
+        "Thickness":15,
+        "Category":"Trainer"
+    },
+    {
+        "Airfoil":"NACA 6409",
+        "Camber":6,
+        "Thickness":9,
+        "Category":"Trainer"
+    },
+    {
+        "Airfoil":"NACA 65(2)-415 a=0.5",
+        "Camber":0,
+        "Thickness":0,
+        "Category":"Transport"
+    },
+    {
+        "Airfoil":"NASA TP-2890",
+        "Camber":2,
+        "Thickness":90,
+        "Category":"Transport"
+    },
+    {
+        "Airfoil":"SD7037-092-88",
+        "Camber":7,
+        "Thickness":37,
+        "Category":"UAV"
+    },
+    {
+        "Airfoil":"SD7062 (14%)",
+        "Camber":7,
+        "Thickness":62,
+        "Category":"STOL"
+    },
+    {
+        "Airfoil":"S1223",
+        "Camber":1,
+        "Thickness":23,
+        "Category":"UAV"
+    },
+    {
+        "Airfoil":"S7055 (10.5%) Flat-Bottomed",
+        "Camber":7,
+        "Thickness":55,
+        "Category":"STOL"
+    },
+    {
+        "Airfoil":"S8036 (16%)",
+        "Camber":8,
+        "Thickness":36,
+        "Category":"STOL"
+    }
+]
