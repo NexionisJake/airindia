@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import imageMap from '../assets/imageMap.json';
 import './ResultsTable.css';
 
 const ResultsTable = ({ results, isLoading }) => {
@@ -71,10 +72,21 @@ const ResultsTable = ({ results, isLoading }) => {
                           <h4>{item.name} Profile Details</h4>
                           <button onClick={() => setSelectedAirfoil(null)}>×</button>
                         </div>
-                        <div className="detail-body">
-                          <p><strong>Primary Use Case:</strong> Ideal for {item.category} operations.</p>
-                          <p><strong>Lift-to-Drag Ratio:</strong> Extremely efficient at {item.efficiency_ld.toFixed(1)} under current conditions.</p>
-                          <p><strong>Aerodynamic Signature:</strong> Low drag coefficient ({item.predicted_cd.toFixed(5)}) allows for sustained energy retention.</p>
+                        <div className="detail-content-wrapper">
+                          <div className="detail-body">
+                            <p><strong>Primary Use Case:</strong> Ideal for {item.category} operations.</p>
+                            <p><strong>Lift-to-Drag Ratio:</strong> Extremely efficient at {item.efficiency_ld.toFixed(1)} under current conditions.</p>
+                            <p><strong>Aerodynamic Signature:</strong> Low drag coefficient ({item.predicted_cd.toFixed(5)}) allows for sustained energy retention.</p>
+                          </div>
+                          {imageMap[item.name] && imageMap[item.name].length > 0 && (
+                            <div className="detail-images">
+                              {imageMap[item.name].map((imgPath, i) => (
+                                <div key={i} className="airfoil-image-container">
+                                  <img src={imgPath} alt={`${item.name} visualization ${i+1}`} className="airfoil-image" />
+                                </div>
+                              ))}
+                            </div>
+                          )}
                         </div>
                       </div>
                     </td>

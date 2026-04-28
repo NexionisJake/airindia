@@ -9,7 +9,7 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
-app = FastAPI(title="Airfoil Optimizer API")
+app = FastAPI(title="AeroPredict API")
 
 frontend_url = os.getenv("FRONTEND_URL", "http://localhost:5173")
 

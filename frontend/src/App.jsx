@@ -4,6 +4,7 @@ import Footer from './components/Footer';
 import InputPanel from './components/InputPanel';
 import ResultsTable from './components/ResultsTable';
 import HistoryPanel from './components/HistoryPanel';
+import AnoAI from './components/AnoAI';
 import { predictAirfoils, checkHealth, fetchCategories } from './services/api';
 import './App.css';
 
@@ -96,8 +97,7 @@ function App() {
 
   return (
     <div className="app-container">
-      {/* Animated particle background effect */}
-      <div className="particle-bg"></div>
+      <AnoAI />
 
       <Header isHealthy={isHealthy} />
       

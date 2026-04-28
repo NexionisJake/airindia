@@ -5,3 +5,4 @@ frontend/dist/
 .env.local
 .DS_Store
 *.ipynb_checkpoints/
+venv/

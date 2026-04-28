@@ -1,4 +1,4 @@
-# Airfoil Optimizer
+# AeroPredict
 
 AI-powered tool for selecting the optimal airfoil for aerospace engineering missions using a trained RandomForestRegressor model.
 
